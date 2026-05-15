@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Sa Scogliera | Pizzeria sul lungomare di Cardedu</title>
+
+  <meta
+    name="description"
+    content="Sa Scogliera è una pizzeria sul lungomare di Cardedu. Pizza classica, napoletana, romana, gourmet e asporto, con impasti curati e ingredienti selezionati."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="container nav">
+      <a class="logo" href="#top" aria-label="Torna all'inizio">
+        Sa <span>Scogliera</span>
+      </a>
+
+      <button class="mobile-menu-button" id="menuButton" type="button" aria-label="Apri menu">
+        Menu
+      </button>
+
+      <nav class="nav-links" id="navLinks" aria-label="Menu principale">
+        <a href="#menu">Menu</a>
+        <a href="#specialita">Specialità</a>
+        <a href="#esperienza">Esperienza</a>
+        <a href="#prenota">Prenota</a>
+        <a href="#asporto">Asporto</a>
+        <a href="#posizione">Dove siamo</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-media" aria-label="Pizza artigianale appena sfornata">
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content" data-reveal>
+        <p class="eyebrow">Lungomare di Cardedu · Pizza · Asporto</p>
+
+        <h1>Pizza calda, impasti curati e serate semplici davanti al mare.</h1>
+
+        <p class="hero-lead">
+          Sa Scogliera è una pizzeria sul lungomare di Cardedu: pizze classiche,
+          napoletane, romane, gourmet e proposte speciali pensate per chi ama mangiare bene
+          senza complicazioni.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button light" href="#menu">Vedi il menu</a>
+          <a class="button ghost-light" href="#prenota">Prenota un tavolo</a>
+        </div>
+
+        <div class="quick-panel" data-reveal>
+          <div>
+            <span>Aperto</span>
+            <strong>Mer–Lun · 19:00–23:30</strong>
+          </div>
+
+          <div>
+            <span>Chiusura</span>
+            <strong>Martedì</strong>
+          </div>
+
+          <div>
+            <span>Servizi</span>
+            <strong>Tavolo e asporto</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro-section">
+      <div class="container intro-grid">
+        <div data-reveal>
+          <p class="section-kicker">La nostra idea</p>
+          <h2>Una pizzeria semplice, calda e riconoscibile.</h2>
+        </div>
+
+        <div class="intro-copy" data-reveal>
+          <p>
+            Il sito deve far venire fame, ma anche aiutare il cliente a decidere in fretta:
+            cosa mangiare, dove siamo, quando siamo aperti e come prenotare.
+          </p>
+
+          <p>
+            Sa Scogliera viene presentata come una pizzeria di mare, concreta e accogliente,
+            con un menu leggibile e una prenotazione rapida tramite WhatsApp.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="specialita" class="signature-section">
+      <div class="container">
+        <div class="signature-card" data-reveal>
+          <div class="signature-image">
+            <img
+              src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?auto=format&fit=crop&w=1400&q=80"
+              alt="Pizza speciale con ingredienti selezionati"
+            />
+          </div>
+
+          <div class="signature-content">
+            <p class="section-kicker">Specialità della casa</p>
+
+            <h2>Pizza con straccetti di manzo e funghi porcini.</h2>
+
+            <p>
+              Una pizza intensa, profumata e generosa: base fragrante, mozzarella,
+              straccetti di manzo, funghi porcini e un filo d’olio a crudo.
+            </p>
+
+            <div class="signature-meta">
+              <div>
+                <span>Stile</span>
+                <strong>Gourmet</strong>
+              </div>
+
+              <div>
+                <span>Prezzo</span>
+                <strong>€ 15,00</strong>
+              </div>
+            </div>
+
+            <a
+              class="button"
+              href="https://wa.me/393406291315?text=Ciao%2C%20vorrei%20ordinare%20o%20prenotare%20da%20Sa%20Scogliera."
+              target="_blank"
+              rel="noopener"
+            >
+              Ordina o prenota
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="menu-section">
+      <div class="container">
+        <div class="section-head centered" data-reveal>
+          <p class="section-kicker">Menu</p>
+          <h2>Pizze classiche, speciali e proposte per ogni serata.</h2>
+          <p>
+            Prezzi e ingredienti sono indicativi e possono essere modificati facilmente.
+            Quando avrai il menu reale, lo sostituiremo senza cambiare la struttura.
+          </p>
+        </div>
+
+        <div class="menu-tabs" data-reveal>
+          <button class="menu-tab active" type="button" data-category="all">Tutto</button>
+          <button class="menu-tab" type="button" data-category="classiche">Classiche</button>
+          <button class="menu-tab" type="button" data-category="speciali">Speciali</button>
+          <button class="menu-tab" type="button" data-category="gourmet">Gourmet</button>
+          <button class="menu-tab" type="button" data-category="fritti">Fritti</button>
+          <button class="menu-tab" type="button" data-category="bevande">Bevande</button>
+        </div>
+
+        <div class="menu-grid" data-reveal>
+          <article class="menu-item" data-category="classiche">
+            <div>
+              <span>Classica</span>
+              <h3>Margherita</h3>
+              <p>Pomodoro, mozzarella, basilico, olio extravergine.</p>
+            </div>
+            <strong>€ 7,00</strong>
+          </article>
+
+          <article class="menu-item" data-category="classiche">
+            <div>
+              <span>Classica</span>
+              <h3>Marinara</h3>
+              <p>Pomodoro, aglio, origano, olio extravergine.</p>
+            </div>
+            <strong>€ 6,00</strong>
+          </article>
+
+          <article class="menu-item" data-category="classiche">
+            <div>
+              <span>Classica</span>
+              <h3>Diavola</h3>
+              <p>Pomodoro, mozzarella, salame piccante.</p>
+            </div>
+            <strong>€ 8,50</strong>
+          </article>
+
+          <article class="menu-item" data-category="classiche">
+            <div>
+              <span>Classica</span>
+              <h3>Capricciosa</h3>
+              <p>Pomodoro, mozzarella, prosciutto cotto, funghi, carciofi, olive.</p>
+            </div>
+            <strong>€ 10,00</strong>
+          </article>
+
+          <article class="menu-item" data-category="speciali">
+            <div>
+              <span>Speciale</span>
+              <h3>Sa Scogliera</h3>
+              <p>Pomodoro, mozzarella, salsiccia, patate al forno, rosmarino.</p>
+            </div>
+            <strong>€ 11,50</strong>
+          </article>
+
+          <article class="menu-item" data-category="speciali">
+            <div>
+              <span>Speciale</span>
+              <h3>Ogliastrina</h3>
+              <p>Fiordilatte, pecorino, salsiccia fresca, cipolla rossa.</p>
+            </div>
+            <strong>€ 12,00</strong>
+          </article>
+
+          <article class="menu-item" data-category="speciali">
+            <div>
+              <span>Speciale</span>
+              <h3>Bufala e Crudo</h3>
+              <p>Pomodoro, bufala, prosciutto crudo, rucola.</p>
+            </div>
+            <strong>€ 12,50</strong>
+          </article>
+
+          <article class="menu-item featured" data-category="gourmet">
+            <div>
+              <span>Gourmet</span>
+              <h3>Manzo e Porcini</h3>
+              <p>Mozzarella, straccetti di manzo, funghi porcini, olio a crudo.</p>
+            </div>
+            <strong>€ 15,00</strong>
+          </article>
+
+          <article class="menu-item" data-category="gourmet">
+            <div>
+              <span>Gourmet</span>
+              <h3>Burrata e Pistacchio</h3>
+              <p>Base bianca, burrata, mortadella, granella di pistacchio.</p>
+            </div>
+            <strong>€ 14,00</strong>
+          </article>
+
+          <article class="menu-item" data-category="gourmet">
+            <div>
+              <span>Gourmet</span>
+              <h3>Tartufo e Speck</h3>
+              <p>Fiordilatte, crema al tartufo, speck croccante, scaglie di grana.</p>
+            </div>
+            <strong>€ 14,50</strong>
+          </article>
+
+          <article class="menu-item" data-category="fritti">
+            <div>
+              <span>Fritti</span>
+              <h3>Patatine fritte</h3>
+              <p>Porzione classica, ideale da condividere.</p>
+            </div>
+            <strong>€ 4,00</strong>
+          </article>
+
+          <article class="menu-item" data-category="fritti">
+            <div>
+              <span>Fritti</span>
+              <h3>Frittura mista</h3>
+              <p>Supplì, crocchette, anelli di cipolla e piccoli sfizi.</p>
+            </div>
+            <strong>€ 8,00</strong>
+          </article>
+
+          <article class="menu-item" data-category="bevande">
+            <div>
+              <span>Bevande</span>
+              <h3>Acqua</h3>
+              <p>Naturale o frizzante.</p>
+            </div>
+            <strong>€ 2,00</strong>
+          </article>
+
+          <article class="menu-item" data-category="bevande">
+            <div>
+              <span>Bevande</span>
+              <h3>Bibite</h3>
+              <p>Coca-Cola, Fanta, Sprite, tè freddo.</p>
+            </div>
+            <strong>€ 3,00</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="esperienza" class="experience-section">
+      <div class="container experience-grid">
+        <div class="experience-copy" data-reveal>
+          <p class="section-kicker">Esperienza</p>
+          <h2>Forno caldo, tavoli semplici e una serata senza fretta.</h2>
+
+          <p>
+            Il cliente deve capire subito cosa trova: una pizzeria informale ma curata,
+            adatta a famiglie, coppie, gruppi di amici e serate estive sul lungomare.
+          </p>
+
+          <a class="text-link" href="#prenota">Prenota un tavolo</a>
+        </div>
+
+        <div class="experience-cards" data-reveal>
+          <article class="experience-card">
+            <h3>Impasti</h3>
+            <p>Base fragrante, attenzione alla lievitazione e proposte diverse per ogni gusto.</p>
+          </article>
+
+          <article class="experience-card">
+            <h3>Ingredienti</h3>
+            <p>Classici italiani, sapori sardi e combinazioni più ricche per le pizze gourmet.</p>
+          </article>
+
+          <article class="experience-card">
+            <h3>Asporto</h3>
+            <p>Ordini semplici e veloci, ideali per una cena comoda a casa o in vacanza.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="prenota" class="booking-section">
+      <div class="container booking-layout">
+        <div class="booking-copy" data-reveal>
+          <p class="section-kicker">Prenotazione</p>
+          <h2>Prenota un tavolo in modo semplice.</h2>
+
+          <p>
+            Compila i campi principali: verrà preparato un messaggio WhatsApp con giorno,
+            orario e numero di persone.
+          </p>
+
+          <div class="hours-box">
+            <h3>Orari</h3>
+
+            <div>
+              <span>Mercoledì - Lunedì</span>
+              <strong>19:00 - 23:30</strong>
+            </div>
+
+            <div>
+              <span>Sabato e Domenica</span>
+              <strong>12:30 - 15:00 · 19:00 - 23:30</strong>
+            </div>
+
+            <div>
+              <span>Martedì</span>
+              <strong>Chiuso</strong>
+            </div>
+          </div>
+        </div>
+
+        <form class="reservation-card" id="reservationForm" data-reveal>
+          <div class="form-row">
+            <div>
+              <label for="reservationName">Nome</label>
+              <input
+                id="reservationName"
+                name="name"
+                type="text"
+                placeholder="Il tuo nome"
+                required
+              />
+            </div>
+
+            <div>
+              <label for="reservationPeople">Persone</label>
+              <select id="reservationPeople" name="people" required>
+                <option value="2">2 persone</option>
+                <option value="3">3 persone</option>
+                <option value="4">4 persone</option>
+                <option value="5">5 persone</option>
+                <option value="6">6 persone</option>
+                <option value="7+">7+ persone</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div>
+              <label for="reservationDate">Data</label>
+              <input id="reservationDate" name="date" type="date" required />
+            </div>
+
+            <div>
+              <label for="reservationTime">Ora</label>
+              <select id="reservationTime" name="time" required>
+                <option value="">Scegli orario</option>
+                <option>19:00</option>
+                <option>19:30</option>
+                <option>20:00</option>
+                <option>20:30</option>
+                <option>21:00</option>
+                <option>21:30</option>
+                <option>22:00</option>
+                <option>22:30</option>
+              </select>
+            </div>
+          </div>
+
+          <label for="reservationMessage">Note</label>
+          <textarea
+            id="reservationMessage"
+            name="message"
+            placeholder="Scrivi eventuali richieste particolari"
+          ></textarea>
+
+          <button class="button full" type="submit">
+            Prepara messaggio WhatsApp
+          </button>
+
+          <p class="form-note">
+            La prenotazione non è automatica: riceverai conferma direttamente dal locale.
+          </p>
+        </form>
+      </div>
+    </section>
+
+    <section id="asporto" class="takeaway-section">
+      <div class="container takeaway-card" data-reveal>
+        <div>
+          <p class="section-kicker">Asporto</p>
+          <h2>Ordina le pizze e passa a ritirarle.</h2>
+
+          <p>
+            Per l’asporto puoi scriverci direttamente su WhatsApp indicando pizze,
+            quantità, nome e orario di ritiro.
+          </p>
+        </div>
+
+        <a
+          class="button"
+          href="https://wa.me/393406291315?text=Ciao%2C%20vorrei%20ordinare%20delle%20pizze%20da%20asporto%20da%20Sa%20Scogliera."
+          target="_blank"
+          rel="noopener"
+        >
+          Ordina su WhatsApp
+        </a>
+      </div>
+    </section>
+
+    <section id="galleria" class="gallery-section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="section-kicker">Galleria</p>
+            <h2>Pizza, forno e atmosfera.</h2>
+          </div>
+
+          <p>
+            Per ora usiamo immagini provvisorie. Quando avrai le foto reali, questa sezione
+            diventerà molto più forte.
+          </p>
+        </div>
+
+        <div class="premium-gallery" data-reveal>
+          <button
+            class="gallery-photo large"
+            data-lightbox
+            data-image="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&w=1600&q=80"
+            type="button"
+            aria-label="Apri foto pizza"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&w=1200&q=80"
+              alt="Pizza appena sfornata"
+            />
+            <span>Pizza appena sfornata</span>
+          </button>
+
+          <button
+            class="gallery-photo"
+            data-lightbox
+            data-image="https://images.unsplash.com/photo-1594007654729-407eedc4be65?auto=format&fit=crop&w=1600&q=80"
+            type="button"
+            aria-label="Apri foto forno"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1594007654729-407eedc4be65?auto=format&fit=crop&w=900&q=80"
+              alt="Forno pizza"
+            />
+            <span>Forno</span>
+          </button>
+
+          <button
+            class="gallery-photo"
+            data-lightbox
+            data-image="https://images.unsplash.com/photo-1548365328-9f547fb0953c?auto=format&fit=crop&w=1600&q=80"
+            type="button"
+            aria-label="Apri foto ingredienti"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1548365328-9f547fb0953c?auto=format&fit=crop&w=900&q=80"
+              alt="Ingredienti per pizza"
+            />
+            <span>Ingredienti</span>
+          </button>
+
+          <button
+            class="gallery-photo wide"
+            data-lightbox
+            data-image="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1600&q=80"
+            type="button"
+            aria-label="Apri foto locale"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1200&q=80"
+              alt="Locale pizzeria"
+            />
+            <span>Serata in pizzeria</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section id="posizione" class="location-section">
+      <div class="container">
+        <div class="location-grid" data-reveal>
+          <div class="location-copy">
+            <p class="section-kicker">Dove siamo</p>
+            <h2>Sa Scogliera, Lungomare di Cardedu.</h2>
+
+            <p>
+              Una posizione comoda per una cena semplice dopo il mare, una pizza con amici
+              o un asporto veloce durante la vacanza.
+            </p>
+
+            <div class="distance-list">
+              <div>
+                <strong>Indirizzo</strong>
+                <span>Lungomare di Cardedu</span>
+              </div>
+
+              <div>
+                <strong>Telefono</strong>
+                <span>340 629 1315</span>
+              </div>
+
+              <div>
+                <strong>Email</strong>
+                <span>acucca03@gmail.com</span>
+              </div>
+
+              <div>
+                <strong>Chiusura</strong>
+                <span>Martedì</span>
+              </div>
+            </div>
+
+            <a
+              class="button secondary"
+              href="https://www.google.com/maps/place/Sa+Scogliera/@39.78515,9.6659432,759m/data=!3m2!1e3!4b1!4m6!3m5!1s0x12de3c6ffb3dcf75:0x4231d7cdefa66fe5!8m2!3d39.78515!4d9.6685181!16s%2Fg%2F11b6h_yqw3?entry=ttu&g_ep=EgoyMDI2MDUxMi4wIKXMDSoASAFQAw%3D%3D"
+              target="_blank"
+              rel="noopener"
+            >
+              Apri su Google Maps
+            </a>
+          </div>
+
+          <div class="map-box">
+            <iframe
+              title="Mappa Sa Scogliera Cardedu"
+              src="https://www.google.com/maps?q=Sa%20Scogliera%20Cardedu&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="faq-section">
+      <div class="container">
+        <div class="section-head centered" data-reveal>
+          <p class="section-kicker">FAQ</p>
+          <h2>Le risposte principali prima di ordinare o prenotare.</h2>
+          <p>
+            Informazioni semplici per evitare dubbi prima di venire al locale.
+          </p>
+        </div>
+
+        <div class="faq-list" data-reveal>
+          <details>
+            <summary>È possibile prenotare un tavolo?</summary>
+            <p>
+              Sì, puoi inviare una richiesta tramite WhatsApp. La prenotazione viene confermata
+              direttamente dal locale.
+            </p>
+          </details>
+
+          <details>
+            <summary>Fate servizio d’asporto?</summary>
+            <p>
+              Sì, è possibile ordinare pizze da asporto e passare a ritirarle all’orario concordato.
+            </p>
+          </details>
+
+          <details>
+            <summary>Fate consegna a domicilio?</summary>
+            <p>
+              Al momento il sito considera tavolo e asporto. La consegna può essere aggiunta
+              in futuro se il servizio viene attivato.
+            </p>
+          </details>
+
+          <details>
+            <summary>Avete pizze senza glutine?</summary>
+            <p>
+              Da confermare con il locale. Inseriremo qui l’informazione definitiva appena disponibile.
+            </p>
+          </details>
+
+          <details>
+            <summary>Gli orari possono cambiare?</summary>
+            <p>
+              Sì, gli orari possono variare in base alla stagione. È sempre meglio verificare
+              telefonicamente o tramite WhatsApp.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Sa Scogliera</strong>
+        <span>Lungomare di Cardedu · Pizzeria e asporto</span>
+      </div>
+
+      <div>
+        <span>© <span id="year"></span> Sa Scogliera</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Chiudi immagine">
+      ×
+    </button>
+
+    <img src="" alt="Foto ingrandita" id="lightboxImage" />
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
